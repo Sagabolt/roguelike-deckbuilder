@@ -1,3 +1,7 @@
+[![Play on make.fun](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/badge/play)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![Entry on make.fun](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/badge/entry)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+[![make.fun bounty](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/badge/bounty)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600)
+
 # Lantern of the Deepwood
 
 A complete roguelike deckbuilder in the browser: carry the last light through
